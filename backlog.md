@@ -1,5 +1,5 @@
 ###TODO
-* figure out why modal disappears and page becomes unresponsive after thumbnail is deleted
+* move thumbnail imageData out of bracelets collection and move into thumbnails collection
 
 ###Work Items
 
