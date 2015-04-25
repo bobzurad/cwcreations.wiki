@@ -1,5 +1,5 @@
 ###TODO
-* move thumbnail imageData out of bracelets collection and move into thumbnails collection
+* deleting product makes page unresponsive (after returning to list view)
 
 ###Work Items
 
