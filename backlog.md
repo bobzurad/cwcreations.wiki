@@ -1,4 +1,5 @@
 ###TODO
+* data-imageIndex is incorrect after deleting image
 * deleting product makes page unresponsive (after returning to list view)
 
 ###Work Items
@@ -12,3 +13,6 @@ use case flow:
 
 ####visual indication when uploading image
 * spinner, toast, something...
+
+####handle timeout
+catch firebase connection/session expiration and redirect to login page
