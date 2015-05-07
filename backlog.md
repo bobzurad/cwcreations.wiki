@@ -1,15 +1,11 @@
 ###TODO
-* data-imageIndex is incorrect after deleting image
 * deleting product makes page unresponsive (after returning to list view)
 
 ###Work Items
 
-####adding and deleting multiple images
-use case flow:
-* add image, add image
-* delete image
-* add image
-* delete image, delete image
+####menu items
+* Jewelry: Pendants(4), Bracelets(20), Earrings(10), Necklaces(2)
+* Paper Crafts: Cards(49)
 
 ####visual indication when uploading image
 * spinner, toast, something...
