@@ -1,5 +1,5 @@
 ###TODO
-* deleting product makes page unresponsive (after returning to list view)
+* when deleting a product, also delete from images and thumbnails
 
 ###Work Items
 
