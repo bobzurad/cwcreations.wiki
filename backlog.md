@@ -1,5 +1,5 @@
 ###TODO
-* fix modals on public facing page
+* fix product detail modal on public facing page
 * upload multiple product types (pendants, earings, cards, necklaces) not just bracelets
 
 ###Work Items
