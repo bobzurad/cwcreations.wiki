@@ -1,5 +1,3 @@
-###TODO
-* when deleting a product, also delete from images and thumbnails
 
 ###Work Items
 
