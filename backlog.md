@@ -1,9 +1,8 @@
+###TODO
+* fix modals on public facing page
+* upload multiple product types (pendants, earings, cards, necklaces) not just bracelets
 
 ###Work Items
-
-####menu items
-* Jewelry: Pendants(4), Bracelets(20), Earrings(10), Necklaces(2)
-* Paper Crafts: Cards(49)
 
 ####visual indication when uploading image
 * spinner, toast, something...
