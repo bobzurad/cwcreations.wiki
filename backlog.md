@@ -1,6 +1,6 @@
 ###TODO
-* include images in productDetail view
-* upload multiple product types (pendants, earings, cards, necklaces) not just bracelets
+* finish productDetail view
+* create multiple product types (pendants, earings, cards, necklaces) not just bracelets
 
 ###Work Items
 
